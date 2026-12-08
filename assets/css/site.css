@@ -266,7 +266,7 @@ a:hover { text-decoration: underline; text-underline-offset: 0.2em; }
   margin-top: 4.5rem;
   background: #ebe4d8;
   border-top: 1px solid var(--line);
-  padding: 3.4rem 0 3.8rem;
+  padding: 3.2rem 0 3.4rem;
   text-align: center;
   color: var(--muted);
 }
@@ -285,22 +285,6 @@ a:hover { text-decoration: underline; text-underline-offset: 0.2em; }
   letter-spacing: 0.12em;
   line-height: 1.7;
   color: var(--muted);
-}
-.footer-source {
-  margin-top: 1.5rem;
-  font-size: 0.74rem;
-  letter-spacing: 0.06em;
-  line-height: 1.8;
-  color: var(--muted);
-}
-.footer-source a {
-  color: var(--muted);
-  text-decoration: none;
-  border-bottom: 1px solid #d2c6b6;
-}
-.footer-source a:hover {
-  color: var(--ink-soft);
-  text-decoration: none;
 }
 
 /* lightbox */
@@ -346,7 +330,7 @@ a:hover { text-decoration: underline; text-underline-offset: 0.2em; }
 .lb-close:hover, .lb-prev:hover, .lb-next:hover { opacity: 1; }
 
 @media (max-width: 720px) {
-  .site-footer { margin-top: 3.2rem; padding: 2.6rem 0 3rem; }
+  .site-footer { margin-top: 3rem; padding: 2.4rem 0 2.6rem; }
   .footer-title { font-size: 0.98rem; letter-spacing: 0.1em; }
 
   body { font-size: 16px; }
