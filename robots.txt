@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://takyhill820-commits.github.io/donn-memorial/sitemap.xml
